@@ -36,6 +36,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4c7f02d4ea65f2c1853089ffd8d2787bdbc63de2f0d29dedbcf8ccdfa0ccd4cf"
 
 [[package]]
+name = "base16ct"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d8b59d472eab27ade8d770dcb11da7201c11234bef9f82ce7aa517be028d462b"
+
+[[package]]
 name = "base64ct"
 version = "1.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -366,7 +372,7 @@ dependencies = [
  "digest",
  "elliptic-curve",
  "rfc6979",
- "serdect",
+ "serdect 0.3.0-rc.0",
  "signature",
  "spki",
 ]
@@ -383,7 +389,7 @@ version = "0.14.0-rc.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cc43715037532dc2d061e5c97e81b684c28993d52a4fa4eb7d2ce2826d78f2f2"
 dependencies = [
- "base16ct",
+ "base16ct 0.2.0",
  "base64ct",
  "crypto-bigint",
  "digest",
@@ -397,7 +403,7 @@ dependencies = [
  "rand_core",
  "sec1",
  "serde_json",
- "serdect",
+ "serdect 0.3.0-rc.0",
  "subtle",
  "tap",
  "zeroize",
@@ -571,7 +577,7 @@ dependencies = [
  "once_cell",
  "proptest",
  "rand_core",
- "serdect",
+ "serdect 0.4.1",
  "sha2",
  "sha3",
  "signature",
@@ -676,7 +682,7 @@ dependencies = [
  "hex-literal",
  "primeorder",
  "sec1",
- "serdect",
+ "serdect 0.4.1",
 ]
 
 [[package]]
@@ -689,7 +695,7 @@ dependencies = [
  "hex-literal",
  "primeorder",
  "rand_core",
- "serdect",
+ "serdect 0.4.1",
  "sha2",
 ]
 
@@ -705,7 +711,7 @@ dependencies = [
  "primeorder",
  "proptest",
  "rand_core",
- "serdect",
+ "serdect 0.4.1",
  "sha2",
 ]
 
@@ -721,7 +727,7 @@ dependencies = [
  "primeorder",
  "proptest",
  "rand_core",
- "serdect",
+ "serdect 0.4.1",
  "sha2",
 ]
 
@@ -729,7 +735,7 @@ dependencies = [
 name = "p521"
 version = "0.14.0-pre.2"
 dependencies = [
- "base16ct",
+ "base16ct 0.2.0",
  "blobby",
  "criterion",
  "ecdsa",
@@ -739,7 +745,7 @@ dependencies = [
  "primeorder",
  "proptest",
  "rand_core",
- "serdect",
+ "serdect 0.4.1",
  "sha2",
 ]
 
@@ -814,7 +820,7 @@ name = "primeorder"
 version = "0.14.0-pre.2"
 dependencies = [
  "elliptic-curve",
- "serdect",
+ "serdect 0.4.1",
 ]
 
 [[package]]
@@ -1011,11 +1017,11 @@ version = "0.8.0-rc.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d1988446eff153796413a73669dfaa4caa3f5ce8b25fac89e3821a39c611772e"
 dependencies = [
- "base16ct",
+ "base16ct 0.2.0",
  "der",
  "hybrid-array",
  "pkcs8",
- "serdect",
+ "serdect 0.3.0-rc.0",
  "subtle",
  "zeroize",
 ]
@@ -1058,7 +1064,17 @@ version = "0.3.0-rc.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2a504c8ee181e3e594d84052f983d60afe023f4d94d050900be18062bbbf7b58"
 dependencies = [
- "base16ct",
+ "base16ct 0.2.0",
+ "serde",
+]
+
+[[package]]
+name = "serdect"
+version = "0.4.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d3ef0e35b322ddfaecbc60f34ab448e157e48531288ee49fafbb053696b8ffe2"
+dependencies = [
+ "base16ct 0.3.0",
  "serde",
 ]
 
@@ -1103,7 +1119,7 @@ dependencies = [
  "proptest",
  "rand_core",
  "rfc6979",
- "serdect",
+ "serdect 0.4.1",
  "signature",
  "sm3",
 ]
